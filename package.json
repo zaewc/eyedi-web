@@ -11,7 +11,8 @@
     "ios:ipa": "bash scripts/build-ipa.sh",
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
-    "build:web": "expo export --platform web --output-dir web-build"
+    "build:web": "expo export --platform web --output-dir web-build",
+    "preview:web": "python3 scripts/serve-web.py"
   },
   "dependencies": {
     "@expo/metro-runtime": "~57.0.17",
